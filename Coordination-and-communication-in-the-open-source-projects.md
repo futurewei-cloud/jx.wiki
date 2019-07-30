@@ -5,3 +5,8 @@
 * Slack 可以用来做即时通讯，也可以和其他开源界人士做交流。 Slack is instant messaging platform for most of open source projects 
 * 当需要做一些设计文档的草案的时候，那就需要Google Docs了。Google Doc saves design document for the coordination between multiple authors
 
+# Create Issues for bugs or feature requests
+![Create New Issue](https://user-images.githubusercontent.com/3345425/62090649-8c0ff900-b222-11e9-9978-d1808786fbf9.png)
+
+# Slack Channel for Instant Messages
+![Slack Communication](https://user-images.githubusercontent.com/3345425/62090719-b5308980-b222-11e9-8260-e630a9ca1d8f.png)
