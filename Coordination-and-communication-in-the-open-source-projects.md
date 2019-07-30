@@ -10,3 +10,9 @@
 
 # Slack Channel for Instant Messages
 ![Slack Communication](https://user-images.githubusercontent.com/3345425/62090719-b5308980-b222-11e9-8260-e630a9ca1d8f.png)
+
+# Google Doc for drafting design documents
+![Google Doc ](https://user-images.githubusercontent.com/3345425/62090766-e1e4a100-b222-11e9-968b-53436dc6aed5.png)
+
+# Medium for publishing official blogs 
+![Medium Publish](https://user-images.githubusercontent.com/3345425/62090813-0b9dc800-b223-11e9-8b78-ac42990c0a32.png)
