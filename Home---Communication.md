@@ -1,3 +1,4 @@
+# Communication in the open source projects
 * 每一个项目应该会开一个GitHub的代码库。 Create Repo under Futurewei-cloud.  In our DevCloud case, we forked existing open source projects from CDF: https://github.com/futurewei-cloud/jx 
 * 代码库下面有个tab 叫Issues， 可以用来交换一些想法和建议。 Issues shall be used to track the individual task requiring multiple people to work together 
 * 有关特性可以用维基页的方式来整理保存。Wiki pages shall be used for the formal design documents 
