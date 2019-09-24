@@ -7,4 +7,6 @@ Jenkins X 设计只能支持 Git。现在研发的时候基本上用了GitHub。
 ### Tekton vs Jenkins 流水线
 在按照Jenkins X的时候有两个选择，一个是采用已有的Jenkins来编辑定义流水线，另外一种是采用Tekton来做流水线。 前者是为了照顾Jenkins已有客户迁移到新的系统。后者是推荐给愿意启用新的服务，也是最终的牵引方向。
  
+#其他组件
 Jenkins X 还会在自身安装过程中安装很多其他组件。这些组件很有可能需要网络连接，在各自的公共镜像仓库中下载这些最新的版本。这些包括Helm， Draf, Skaffold, Pows, Jenkins, Nexus, Docker Registry。
+在安装Jenkins的过程中还会遇到其他的一些问题，比方说 Ingress, DNS, domains, certificates。
