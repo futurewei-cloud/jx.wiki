@@ -1,2 +1,7 @@
 Prerequisites （先要条件）：
 Jenkins X 有个基本原则，它并没有试图把所有的功能都重新写一遍。它需要的功能，如果业界已经有了开源软件，就采取拿来主义。 
+### Kubernetes集群
+首先我们需要一个稳定的，而且有多个集群的Kubernetes系统。 Jenkins X号称已经支持阿里云，国内的其他云也应该做一些尝试，看看Kubernetes系统能不能装上Jenkins X。但是Jenkins X本身对各个云的对接需要添加，国内的其他共有云：华为云，百度云，腾讯云都需要在JenkinsX上增加接口。私有云下的Kubernetes集群应该能够安装Jenkins X。
+### GIT
+Jenkins X 设计只能支持 Git。现在研发的时候基本上用了GitHub。其他的Git都需要再验证，可能要增加支持。 
+ 
