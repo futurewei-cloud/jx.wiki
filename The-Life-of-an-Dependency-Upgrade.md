@@ -1,0 +1,7 @@
+In the open source projects, we often have a lot of dependencies on other open source projects.  In Kubernetes, it depends on etcd as the storage which is a separated open source project.  Here is an example how an upgrade starts and where it ends. 
+
+In Kubernetes 1.13, [the bug 72102 of kube-apiserver](https://github.com/kubernetes/kubernetes/issues/72102) was found. Due to this bug, kube-apiserver is not able to connect to etcd. 
+In etcd, two bugs are opened and resolved.  One of commit in [10911 pull](https://github.com/etcd-io/etcd/pull/10911/commits) uses the new "credentials" package which switches from grpc package to etcd clientv3 package. It also upgrade gRPC1.22. 
+This fix in etcd also addresses the issue in Kubernetes. Thus, Kubernetes community decides to upgrade to etcd v3.3.15.  
+
+
