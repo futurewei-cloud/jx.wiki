@@ -4,4 +4,6 @@ In Kubernetes 1.13, [the bug 72102 of kube-apiserver](https://github.com/kuberne
 In etcd, two bugs are opened and resolved.  One of commit in [10911 pull](https://github.com/etcd-io/etcd/pull/10911/commits) uses the new "credentials" package which switches from grpc package to etcd clientv3 package. It also upgrade gRPC1.22. 
 This fix in etcd also addresses the issue in Kubernetes. Thus, Kubernetes community decides to upgrade to etcd v3.3.15.  
 
+Another [pull request #81434](https://github.com/kubernetes/kubernetes/pull/81434) is created to update to etcd v3.3.15.  The thread discusses some issues related to the version of etcd.   
+
 
