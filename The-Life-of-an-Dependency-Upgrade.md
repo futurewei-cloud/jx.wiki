@@ -6,4 +6,6 @@ This fix in etcd also addresses the issue in Kubernetes. Thus, Kubernetes commun
 
 Another [pull request #81434](https://github.com/kubernetes/kubernetes/pull/81434) is created to update to etcd v3.3.15.  The thread discusses some issues related to the version of etcd.   
 
+Finally the [pull request # 84329](https://github.com/kubernetes/kubernetes/pull/84329) is created to update default etcd server to 3.4.3. 
+
 
