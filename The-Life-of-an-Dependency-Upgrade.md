@@ -8,4 +8,9 @@ Another [pull request #81434](https://github.com/kubernetes/kubernetes/pull/8143
 
 Finally the [pull request # 84329](https://github.com/kubernetes/kubernetes/pull/84329) is created to update default etcd server to 3.4.3. 
 
+The process to get the image pushed: 
+* build and push etcd-related images to gcr.io/k8s-image-staging
+* test the new images in K8s cluster
+* promote images from staging repo to gcr.io/google-containers via registry promoter.
+
 
